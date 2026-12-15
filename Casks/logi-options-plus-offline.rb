@@ -11,7 +11,7 @@ cask "logi-options-plus-offline" do
     skip "Offline installer has no version information"
   end
 
-  depends_on macos: :catalina
+  depends_on macos: :tahoe
 
   installer script: {
     executable: "logioptionsplus_installer_offline.app/Contents/MacOS/logioptionsplus_installer",
