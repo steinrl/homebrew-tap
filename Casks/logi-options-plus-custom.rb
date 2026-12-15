@@ -11,7 +11,7 @@ cask "logi-options-plus-custom" do
     skip "Custom installer has no version information"
   end
 
-  depends_on macos: :catalina
+  depends_on macos: :tahoe
 
   installer script: {
     executable: "logioptionsplus_installer.app/Contents/MacOS/logioptionsplus_installer",
